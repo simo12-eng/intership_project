@@ -63,3 +63,14 @@
     Integrate intelligent digital tools into education
     
     Promote innovation in e-learning environments
+<h1> Result </h1>
+<h3>Home page</h3>
+<img width="945" height="437" alt="image" src="https://github.com/user-attachments/assets/8c71fe18-969a-4930-9b65-6a1df7b98a5f" />
+<h3>Teacher space</h3>
+<img width="945" height="549" alt="image" src="https://github.com/user-attachments/assets/61294281-dc7b-4fc7-8475-dd1821111611" />
+<h3>Smart 3D Mind Mapping Tool</h3>
+<img width="945" height="428" alt="image" src="https://github.com/user-attachments/assets/12bf1b9d-8796-462a-a96c-1d56e37fa80d" />
+<h3> List of saved mind maps</h3>
+<img width="945" height="642" alt="image" src="https://github.com/user-attachments/assets/4ed9347a-a591-4749-8358-546072b188cf" />
+
+
